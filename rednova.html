@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RedNova Solutions | Redes seguras, eficientes y sostenibles</title>
+  <meta name="description" content="Instalación, configuración y mantenimiento de redes para hogares y PYMES en El Salvador. Seguridad, eficiencia y soporte confiable con enfoque sostenible." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0f172a;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--brand:#22d3ee;--accent:#38bdf8;--ok:#10b981;--warn:#f59e0b}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;background:#0b1220;color:var(--text)}
+    a{color:var(--brand);text-decoration:none}
+    header{position:sticky;top:0;z-index:50;background:rgba(15,23,42,.8);backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.3px}
+    .logo{width:28px;height:28px;border-radius:8px;background:conic-gradient(from 45deg,var(--brand),var(--accent));box-shadow:0 0 24px rgba(56,189,248,.35)}
+    .nav a{color:var(--text);opacity:.9;margin-left:18px;font-weight:600}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#041019;font-weight:800;border:0;box-shadow:0 6px 18px rgba(56,189,248,.25);cursor:pointer}
+    .btn.outline{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.15)}
+    .hero{padding:80px 0;background:radial-gradient(1200px 600px at 20% -10%,rgba(34,211,238,.15),transparent),radial-gradient(1000px 500px at 90% 10%,rgba(56,189,248,.15),transparent)}
+    .hero h1{font-size:clamp(28px,4.8vw,52px);line-height:1.08;margin:0 0 10px}
+    .hero p{max-width:820px;font-size:clamp(16px,2.1vw,20px);color:var(--muted)}
+    .hero .cta{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+    section{padding:64px 0;border-top:1px solid rgba(255,255,255,.06)}
+    .grid{display:grid;gap:22px}
+    .grid.cols-3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .grid.cols-2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.07);border-radius:18px;padding:20px}
+    h2{font-size:clamp(22px,3vw,32px);margin:0 0 10px}
+    h3{margin:0 0 8px}
+    .muted{color:var(--muted)}
+    .list{margin:12px 0 0;padding:0 0 0 18px}
+    .price{font-size:28px;font-weight:800;color:#d1fae5}
+    .badge{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(34,211,238,.15);color:#99f6e4;font-weight:700;font-size:12px;border:1px solid rgba(34,211,238,.35)}
+    .table{width:100%;border-collapse:collapse}
+    .table th,.table td{padding:12px;border-bottom:1px solid rgba(255,255,255,.06);text-align:left}
+    .table th{color:#cbd5e1;font-weight:700}
+    .kpi{display:flex;align-items:center;gap:10px}
+    .kpi i{width:10px;height:10px;border-radius:50%}
+    .kpi.ok i{background:var(--ok)}.kpi.warn i{background:var(--warn)}
+    .footer{padding:30px 0;color:var(--muted)}
+    .tag{display:inline-block;margin:6px 6px 0 0;padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.12);color:#d1d5db;font-size:12px}
+    .contact{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+    @media (max-width:860px){.contact{grid-template-columns:1fr}}
+    input,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0b1220;color:#e5e7eb}
+    label{font-size:14px;color:#cbd5e1}
+    form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media (max-width:700px){form .row{grid-template-columns:1fr}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "RedNova Solutions S.A. de C.V.",
+    "url": "https://rednova.example",
+    "logo": "https://rednova.example/logo.png",
+    "slogan": "Conectados con el futuro del planeta.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Torre Avante, 2do nivel, Oficina #38, Bulevar Orden de Malta, Santa Elena",
+      "addressLocality": "Antiguo Cuscatlán",
+      "addressRegion": "La Libertad",
+      "addressCountry": "SV"
+    },
+    "sameAs": ["https://facebook.com/RedNovaSV","https://instagram.com/RedNovaSV"]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><div class="logo" aria-hidden="true"></div> <span>RedNova Solutions</span></div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#paquetes">Paquetes</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+        <a class="btn" href="#contacto">Cotizar ahora</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="badge">“Conectados con el futuro del planeta.”</span>
+        <h1>Redes seguras, eficientes y sostenibles para hogares y PYMES</h1>
+        <p>Instalación, configuración y mantenimiento de redes con <strong>seguridad</strong>, <strong>automatización</strong> y <strong>soporte accesible</strong>. Operamos en el Área Metropolitana de San Salvador y zonas cercanas. Paquetes listos para instalar y un equipo técnico que habla claro.</p>
+        <div class="cta">
+          <a class="btn" href="#paquetes">Ver paquetes</a>
+          <a class="btn outline" href="#contacto">Agendar evaluación</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="container">
+        <h2>¿Qué hacemos?</h2>
+        <p class="muted">Soluciones integrales de conectividad con enfoque en seguridad y sostenibilidad.</p>
+        <div class="grid cols-3" style="margin-top:18px">
+          <div class="card">
+            <h3>Instalación & Configuración</h3>
+            <p class="muted">Routers, switches, APs y cableado certificado. Topologías estables y documentadas.</p>
+            <ul class="list">
+              <li>WiFi completo por áreas</li>
+              <li>Segmentación básica de red</li>
+              <li>Pruebas y hardening inicial</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Soporte & Mantenimiento</h3>
+            <p class="muted">Atención remota/presencial, ajustes, actualizaciones y prevención.</p>
+            <ul class="list">
+              <li>Monitoreo y optimización</li>
+              <li>Respuesta prioritaria</li>
+              <li>Documentación de cambios</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Seguridad & Automatización</h3>
+            <p class="muted">Buenas prácticas, filtrado y automatizaciones que reducen errores.</p>
+            <ul class="list">
+              <li>Políticas básicas de seguridad</li>
+              <li>Backups de configuración</li>
+              <li>Asesoría de ciberhigiene</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:22px">
+          <h3>Compromiso ambiental</h3>
+          <p class="muted">Configuraciones que ahorran energía, reciclaje de equipos y fomento del teletrabajo, tal como lo establece nuestra filosofía empresarial.</p>
+          <div>
+            <span class="tag">Equipos eficientes</span>
+            <span class="tag">Reciclaje responsable</span>
+            <span class="tag">Huella de carbono menor</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="paquetes">
+      <div class="container">
+        <h2>Paquetes</h2>
+        <p class="muted">Precios referenciales. Se ajustan según alcance, equipos y sitio.</p>
+        <div class="grid cols-3" style="margin-top:18px">
+          <div class="card">
+            <h3>Hogar Básico</h3>
+            <p class="price">$100 – $300</p>
+            <ul class="list">
+              <li>Instalación y WiFi estable</li>
+              <li>Optimización de cobertura</li>
+              <li>Capacitación breve</li>
+            </ul>
+            <p><a class="btn" href="#contacto">Quiero este</a></p>
+          </div>
+          <div class="card">
+            <h3>PyME Estándar</h3>
+            <p class="price">$400 – $500</p>
+            <ul class="list">
+              <li>APs adicionales y seguridad</li>
+              <li>Configuraciones personalizadas</li>
+              <li>Soporte inicial incluido</li>
+            </ul>
+            <p><a class="btn" href="#contacto">Cotizar</a></p>
+          </div>
+          <div class="card">
+            <h3>Empresarial Plus</h3>
+            <p class="price">$800+</p>
+            <ul class="list">
+              <li>VLANs y automatización</li>
+              <li>Plan de soporte mensual</li>
+              <li>Documentación completa</li>
+            </ul>
+            <p><a class="btn" href="#contacto">Solicitar propuesta</a></p>
+          </div>
+        </div>
+
+        <div class="grid cols-3" style="margin-top:22px">
+          <div class="card kpi ok"><i></i><div>
+            <strong>Soporte accesible</strong>
+            <p class="muted">Atención clara para usuarios no técnicos.</p>
+          </div></div>
+          <div class="card kpi ok"><i></i><div>
+            <strong>Personalización</strong>
+            <p class="muted">Soluciones ajustadas a espacio y presupuesto.</p>
+          </div></div>
+          <div class="card kpi ok"><i></i><div>
+            <strong>Calidad y seguridad</strong>
+            <p class="muted">Buenas prácticas y respaldos de configuración.</p>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros">
+      <div class="container">
+        <h2>Nosotros</h2>
+        <div class="grid cols-2" style="margin-top:12px">
+          <div class="card">
+            <h3>Misión</h3>
+            <p class="muted">Brindar soluciones de redes seguras, eficientes y accesibles para hogares y pequeñas empresas, con soporte confiable y compromiso ambiental.</p>
+            <h3 style="margin-top:16px">Visión</h3>
+            <p class="muted">Ser líderes regionales en conectividad sostenible, reconocidos por innovación, responsabilidad ambiental y servicio al cliente.</p>
+          </div>
+          <div class="card">
+            <h3>Valores</h3>
+            <table class="table">
+              <tr><th>Valor</th><th>Cómo se refleja</th></tr>
+              <tr><td>Innovación</td><td>Uso de tecnologías modernas y escalables</td></tr>
+              <tr><td>Compromiso</td><td>Soluciones adaptadas a cada cliente</td></tr>
+              <tr><td>Responsabilidad</td><td>Seguridad digital y uso eficiente de recursos</td></tr>
+              <tr><td>Sostenibilidad</td><td>Reducción de consumo y reciclaje</td></tr>
+              <tr><td>Confianza</td><td>Soporte profesional y cercano</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h3>Equipo fundador</h3>
+          <p class="muted">Profesionales en Infraestructura de Redes Informáticas con enfoque en servicio, seguridad y sostenibilidad.</p>
+          <div class="grid cols-2" style="margin-top:10px">
+            <div class="card">
+              <strong>Daniel Amaya</strong>
+              <p class="muted">Director General – gestión estratégica y liderazgo.</p>
+            </div>
+            <div class="card">
+              <strong>Javier Morán</strong>
+              <p class="muted">Jefe de Expansión y Ventas – desarrollo comercial y relaciones.</p>
+            </div>
+            <div class="card">
+              <strong>Alejandra Rivas</strong>
+              <p class="muted">Jefa de Marketing y Diseño – identidad visual y campañas.</p>
+            </div>
+            <div class="card">
+              <strong>Sara Guerra</strong>
+              <p class="muted">Jefa de Finanzas y Compras – control presupuestario y proveedores.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="container">
+        <h2>Contacto & Ubicación</h2>
+        <div class="contact" style="margin-top:12px">
+          <div class="card">
+            <h3>Cuéntanos tu necesidad</h3>
+            <p class="muted">Completa el formulario para recibir una cotización o agenda una visita técnica.</p>
+            <form onsubmit="return sendMail(event)">
+              <div class="row">
+                <div>
+                  <label>Nombre</label>
+                  <input required type="text" id="name" placeholder="Tu nombre" />
+                </div>
+                <div>
+                  <label>Email</label>
+                  <input required type="email" id="email" placeholder="tucorreo@ejemplo.com" />
+                </div>
+              </div>
+              <div class="row" style="margin-top:12px">
+                <div>
+                  <label>Teléfono (opcional)</label>
+                  <input type="tel" id="phone" placeholder="+503 …" />
+                </div>
+                <div>
+                  <label>Paquete de interés</label>
+                  <select id="plan" style="width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0b1220;color:#e5e7eb">
+                    <option>Hogar Básico</option>
+                    <option>PyME Estándar</option>
+                    <option>Empresarial Plus</option>
+                    <option>Asesoría personalizada</option>
+                  </select>
+                </div>
+              </div>
+              <div style="margin-top:12px">
+                <label>Mensaje</label>
+                <textarea id="msg" rows="4" placeholder="Describe tu espacio, número de dispositivos y urgencia"></textarea>
+              </div>
+              <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+                <button class="btn" type="submit">Enviar por correo</button>
+                <a class="btn outline" id="wa" href="#">Escribir por WhatsApp</a>
+              </div>
+            </form>
+          </div>
+          <div class="card">
+            <h3>Oficina central</h3>
+            <p class="muted" style="margin-bottom:8px">Torre Avante, 2do nivel, Oficina #38, Bulevar Orden de Malta, Santa Elena, Antiguo Cuscatlán, El Salvador.</p>
+            <div class="grid cols-2">
+              <div>
+                <p><strong>Email</strong><br><a id="mailto" href="mailto:contacto@rednova.example">contacto@rednova.example</a></p>
+                <p><strong>Teléfono</strong><br><span>+503 0000 0000</span></p>
+              </div>
+              <div>
+                <p><strong>Horario</strong><br><span>Lun–Vie: 8:00–17:00</span><br><span>Sáb: 8:00–12:00</span></p>
+              </div>
+            </div>
+            <div class="card" style="margin-top:10px">
+              <p class="muted">Áreas de cobertura inicial: San Salvador, Santa Tecla, Soyapango y alrededores.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <p>© <span id="year"></span> RedNova Solutions S.A. de C.V. — Todos los derechos reservados.</p>
+      <p class="muted">Hecho con foco en seguridad, eficiencia y sostenibilidad.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Año actual
+    document.getElementById('year').textContent = new Date().getFullYear()
+
+    // Enviar por correo con asunto y cuerpo prellenado
+    function sendMail(e){
+      e.preventDefault()
+      const name=document.getElementById('name').value.trim()
+      const email=document.getElementById('email').value.trim()
+      const phone=document.getElementById('phone').value.trim()
+      const plan=document.getElementById('plan').value
+      const msg=document.getElementById('msg').value.trim()
+      const subject=encodeURIComponent(`[RedNova] Cotización – ${plan}`)
+      const body=encodeURIComponent(`Hola RedNova,\n\nSoy ${name}. Me interesa el paquete: ${plan}.\n\nDetalles: ${msg}\nTeléfono: ${phone}\nCorreo: ${email}\n\nGracias.`)
+      window.location.href=`mailto:contacto@rednova.example?subject=${subject}&body=${body}`
+      return false
+    }
+
+    // WhatsApp CTA (sustituir 50300000000 por el número real)
+    const wa=document.getElementById('wa')
+    wa.addEventListener('click',function(e){
+      const plan=document.getElementById('plan').value
+      const name=document.getElementById('name').value.trim()||'—'
+      const msg=document.getElementById('msg').value.trim()
+      const text=encodeURIComponent(`Hola RedNova, soy ${name}. Me interesa: ${plan}. Detalles: ${msg}`)
+      wa.setAttribute('href',`https://wa.me/50300000000?text=${text}`)
+    })
+  </script>
+</body>
+</html>
